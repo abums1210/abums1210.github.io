@@ -11,6 +11,8 @@ tags: review time surreal
 Jeeva (Vishnu Vishal) and Kayal (Mamitha Baiju) - two people looking for a break in their lives, get work in the same organization and on the same village, under the same skies. Yet, the only way they can communicate with each other is through a telephone wired with a FM radio. Why and how that changed their live forever forms the crux of the story.
 <!--more--> 
 
+To read in Tamil, [click here]({{ site.baseurl }}/reviews/2026/12/25/Irandu-Vaanam-Review/).
+
 First of all, it's a brilliant and well written movie from the "Ratchasan" director Ramkumar. A story which plays with time a lot has lot of chances to falter, and yet the director-writer steers the ship across the ocean of time with such ease and visual depiction that blows my mind. 
 
 Directors like Christopher Nolan for example, who play with time based storytelling in his movies for breakfast, would rather make a mincemeat of this with a convoluted screenplay that would rather leave the audience scratching their heads. On the other hand, Ramkumar brings a solid emotional connection between the pair as it's core and touches upon education, societal issues, women empowerment, toxic relationships, caste discrimination, etc etc. plaguing our state and has woven it cleanly into a timeless classic fantasy that Tamil cinema hasn't seen yet. 
